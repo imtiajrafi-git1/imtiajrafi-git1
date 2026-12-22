@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72">
-<defs><radialGradient id="g" cx="0.9" cy="0.1" r="0.7"><stop offset="0" stop-color="#FFB454" stop-opacity=".45"/><stop offset="1" stop-color="#FFB454" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect width="900" height="72" rx="14"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="900" height="72" fill="#101A2E"/><rect width="900" height="72" fill="url(#g)"/><text x="32" y="48" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#F3F5FA" >📊 GitHub Stats</text><text x="868" y="47" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FFB454" text-anchor="end">Live activity, streaks and contributions</text></g></svg>
