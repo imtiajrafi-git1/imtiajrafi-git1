@@ -38,11 +38,6 @@
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=imtiajrafi-git1&hide_border=true&border_radius=14&background=101A2E&ring=FFB454&fire=FF8FA3&currStreakNum=F3F5FA&sideNums=5EE0C0&currStreakLabel=FFB454&sideLabels=B9A8FF&dates=AEB9D0&stroke=2A3654" width="100%" alt="Streak stats"></p>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=imtiajrafi-git1&hide_border=true&radius=14&bg_color=101A2E&color=AEB9D0&title_color=FFB454&line=5EE0C0&point=FFB454&area=true&area_color=5EE0C0" width="100%" alt="Activity graph"></p>
-
-<p align="center"><img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart"></p>
-<p align="center"><img src="dist/snake.svg" width="100%" alt="Snake eating my contribution graph"></p>
-
 ---
 
 <p align="center"><img src="assets/certs.svg" width="100%" alt="Certifications: Google Cloud Professional ML Engineer; DIU Code Trap, Spring 2025; DIU Robotics Club; ICT Division and UNICEF Safe Internet for Children; DIU Photographic Society 2025; Mega Cultural Event 2020 People’s Choice; Dept. of SWE Appreciation; Cultural Cloud Carnival"></p>
